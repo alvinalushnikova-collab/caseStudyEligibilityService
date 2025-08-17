@@ -1,0 +1,11 @@
+spring:
+    config:
+        import: "optional:file:./.env/local.yml"
+api:
+  key: apiKey
+http-endpoints:
+  client: http://localhost:8081
+  account: http://localhost:8082
+logging:
+  level:
+    com.example.eligibility: debug

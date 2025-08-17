@@ -1,0 +1,8 @@
+# This is a template for the env file secrets. It should be copied to a file named <env>.yml - matching the name
+# of the spring profile application configuration which imports it and actual values set.
+{
+  "apiKey": "key",
+  "spring.datasource.password": "Passw0rd#1",
+  "spring.datasource.url": "jdbc:postgresql://localhost:5433/postgres",
+  "spring.datasource.username": "orders"
+}

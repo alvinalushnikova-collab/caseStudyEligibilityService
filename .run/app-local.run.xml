@@ -1,0 +1,11 @@
+<component name="CaseStudyEligibilityServiceApplication">
+  <configuration default="false" name="app-dev" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <option name="ACTIVE_PROFILES" value="local" />
+    <envs>
+      <env name="TESTCONTAINERS_REUSE_ENABLE" value="true" />
+      <env name="TESTCONTAINERS_RYUK_DISABLED" value="true" />
+    </envs>
+    <module name="eligibility-service" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="CaseStudyEligibilityServiceApplication" />
+  </configuration>
+</component>

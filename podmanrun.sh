@@ -1,0 +1,1 @@
+podman run -d --name case-study-db -e POSTGRES_DB=case_study -e POSTGRES_USER=orders -e POSTGRES_PASSWORD=Passw0rd#1 -p 5433:5432 postgres:16.9

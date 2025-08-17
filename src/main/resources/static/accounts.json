@@ -1,0 +1,23 @@
+{
+  "accounts": [
+    {
+      "iban": "DE89370400440532013000",
+      "currency": "EUR",
+      "product_id": "SB0_22291",
+      "closing_date": "2025-12-31"
+    },
+    {
+      "prefix": "000000",
+      "currency": "CZK",
+      "bank_code": "08000",
+      "product_id": "SB0_22291",
+      "number": "1234567890",
+      "closing_date": "2025-12-31"
+    }
+  ],
+  "client": {
+    "forename": "Filip",
+    "surname": "Moravec",
+    "clientId": "1234-56-78-90.12.34.567890"
+  }
+}

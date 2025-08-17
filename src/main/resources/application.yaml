@@ -1,0 +1,29 @@
+spring:
+  messages:
+    basename: messages
+    encoding: UTF-8
+  application:
+    name: "caseStudyEligibilityService"
+  datasource:
+    driverClassName: org.postgresql.Driver
+    hikari:
+      schema: ${spring.application.name}
+  jpa:
+    hibernate.ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        default_schema: "\"${spring.application.name}\""
+        order_updates: true
+        jdbc:
+          batch_size: 40
+          batch_versioned_data: true
+  flyway:
+    enabled: true
+    schemas: ${spring.application.name}
+    password: ${spring.datasource.password}
+    url: ${spring.datasource.url}
+    user: ${spring.datasource.username}
+    locations: classpath:db/migration
+

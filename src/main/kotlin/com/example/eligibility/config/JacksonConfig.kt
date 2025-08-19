@@ -21,10 +21,10 @@ import org.springframework.context.annotation.Bean
  * This configuration is applied globally to all JSON (de)serialization in the application.
  */
 @Configuration
-open class JacksonConfig {
+class JacksonConfig {
 
     @Bean
-    open fun jacksonCustomizer(): Jackson2ObjectMapperBuilderCustomizer {
+    fun jacksonCustomizer(): Jackson2ObjectMapperBuilderCustomizer {
         return Jackson2ObjectMapperBuilderCustomizer { jacksonObjectMapperBuilder ->
             val module = SimpleModule().apply {
                 addDeserializer(Account::class.java, AccountDeserializer())

@@ -14,6 +14,8 @@ podman run -d --name case-study-db \
   -e POSTGRES_PASSWORD=Passw0rd#1 \
   -p 5433:5432 postgres:16.9
 ```
+For mock external services, you can use the mockAll pofile. This is useful for testing purposes.
+
 
 ## Testcontainers
 

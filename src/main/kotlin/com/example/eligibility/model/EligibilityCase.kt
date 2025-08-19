@@ -7,8 +7,6 @@ import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
 import jakarta.persistence.SequenceGenerator
 import java.time.LocalDateTime
-import java.util.UUID
-
 /**
  * Entity representing an eligibility case for a client.
  *
@@ -48,7 +46,7 @@ class EligibilityCase(
     }
 
     override fun hashCode(): Int {
-        var result = id?.hashCode() ?: 0
+        val result = id?.hashCode() ?: 0
         return result
     }
 }

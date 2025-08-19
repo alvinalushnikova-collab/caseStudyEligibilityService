@@ -7,11 +7,11 @@ import org.testcontainers.containers.PostgreSQLContainer
 import org.testcontainers.utility.DockerImageName
 
 @TestConfiguration(proxyBeanMethods = false)
-open class TestcontainersConfiguration {
+class TestcontainersConfiguration {
 
 	@Bean
 	@ServiceConnection
-	open fun postgresContainer(): PostgreSQLContainer<*> {
+	 fun postgresContainer(): PostgreSQLContainer<*> {
 		return PostgreSQLContainer(DockerImageName.parse("postgres:latest")).apply {
 			withDatabaseName("testdb")
 			withUsername("user")

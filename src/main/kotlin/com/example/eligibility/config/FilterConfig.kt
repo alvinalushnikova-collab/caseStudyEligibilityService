@@ -16,9 +16,9 @@ import org.springframework.context.annotation.Configuration
  * @param auditLogRepo Repository for storing audit log entries.
  */
 @Configuration
-open class FilterConfig(private val auditLogRepo: AuditLogRepo,) {
+ class FilterConfig(private val auditLogRepo: AuditLogRepo,) {
     @Bean
-    open fun loggingFilter(): FilterRegistrationBean<RequestResponseAuditFilter?> {
+     fun loggingFilter(): FilterRegistrationBean<RequestResponseAuditFilter?> {
         val registrationBean = FilterRegistrationBean<RequestResponseAuditFilter?>()
         registrationBean.filter = RequestResponseAuditFilter(
             auditLogRepo = auditLogRepo
@@ -27,7 +27,7 @@ open class FilterConfig(private val auditLogRepo: AuditLogRepo,) {
         return registrationBean
     }
     @Bean
-    open fun correlationIdFilter(): FilterRegistrationBean<CorrelationIdFilter?> {
+    fun correlationIdFilter(): FilterRegistrationBean<CorrelationIdFilter?> {
         val registrationBean = FilterRegistrationBean<CorrelationIdFilter?>()
         registrationBean.filter = CorrelationIdFilter()
         registrationBean.addUrlPatterns("/*")

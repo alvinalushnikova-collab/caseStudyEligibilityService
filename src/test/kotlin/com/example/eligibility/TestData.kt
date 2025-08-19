@@ -11,8 +11,6 @@ import com.example.eligibility.model.InternationalAccount
 import java.time.LocalDateTime
 
 object TestData {
-
-    val ELIGIBILITY_RESPONSE = GetEligibilityResponse(true)
     val CLIENT =
         GetClientDetailResponse("2007-08-15", "Filip", GetClientDetailResponse.GenderEnum.M, false, "Moravec")
     val CLIENT_NO_ADULT =

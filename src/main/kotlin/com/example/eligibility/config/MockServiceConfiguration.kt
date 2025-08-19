@@ -10,7 +10,6 @@ import org.springframework.context.annotation.Configuration
 import org.springframework.context.annotation.Primary
 import org.springframework.context.annotation.Profile
 import org.springframework.core.io.ClassPathResource
-import org.springframework.web.reactive.function.client.WebClientResponseException
 
 @Configuration
 @Profile("mockAll")
@@ -41,7 +40,7 @@ class MockClientService(
         correlationId: String?
     ): GetClientDetailResponse {
         val resource = ClassPathResource("/static/client.json")
-        val response = ObjectMapper().readValue(resource.inputStream, GetClientDetailResponse::class.java)
+        val response = objectMapper.readValue(resource.inputStream, GetClientDetailResponse::class.java)
         return response
     }
 }

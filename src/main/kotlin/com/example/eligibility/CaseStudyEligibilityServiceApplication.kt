@@ -10,8 +10,7 @@ import org.springframework.scheduling.annotation.EnableScheduling
 @EnableScheduling
 @EnableCaching
 @EnableJpaRepositories
-open class CaseStudyEligibilityServiceApplication
-///todo logs
+class CaseStudyEligibilityServiceApplication
 fun main(args: Array<String>) {
 	runApplication<CaseStudyEligibilityServiceApplication>(*args)
 }
